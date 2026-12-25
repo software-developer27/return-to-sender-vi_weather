@@ -1,0 +1,40 @@
+/*
+ * THE LOOK OF THE APP: pale blue writing paper, blue-black ink, a brown envelope. Only the stamp is violet, and nothing is red.
+ * Every colour comes from these variables. Day is the default; night follows the device, unless Day or Night is chosen.
+ * Night values appear twice (device and choice). Change both.
+ * Keep the text readable: ink on paper and card at least 7:1; muted and link at least 4.5:1; on-accent on accent at least 4.5:1;
+ * edge and ring at least 3:1; ink and stamp on the envelope at least 4.5:1. The browser checks (npm run e2e) test this on every page.
+ */
+:root {
+  --paper: #EAF0F4;        /* the page */
+  --card: #FBFDFE;         /* fields, cards, the menu */
+  --ink: #17293B;          /* text */
+  --muted: #4A5D70;        /* smaller text: hints, times, dates */
+  --line: #C3CFD8;         /* thin lines */
+  --edge: #74879A;         /* borders of buttons and fields */
+  --accent: #1F4467;       /* main buttons */
+  --on-accent: #FFFFFF;    /* text on main buttons */
+  --accent-soft: #D5E2EC;  /* chosen answers, soft panels */
+  --link: #1F4467;         /* links */
+  --ring: #1F4467;         /* focus, chosen borders, charts */
+  --envelope: #D9C39C;     /* the envelope and the drawer */
+  --envelope-edge: #8A6F41;
+  --stamp: #5A2F8A;        /* only the stamp */
+  --radius: .75rem;
+  --font: "Atkinson Hyperlegible Next Variable", system-ui, sans-serif; /* made to be easy to read; saved inside the app, works offline */
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #0F1A25; --card: #192735; --ink: #E4ECF2; --muted: #A9B9C7; --line: #33475A; --edge: #7690A6;
+    --accent: #A3C6E4; --on-accent: #0E1C29; --accent-soft: #26405A; --link: #A3C6E4; --ring: #A3C6E4;
+    --envelope: #54462F; --envelope-edge: #B89A67; --stamp: #D9C2F5;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #0F1A25; --card: #192735; --ink: #E4ECF2; --muted: #A9B9C7; --line: #33475A; --edge: #7690A6;
+  --accent: #A3C6E4; --on-accent: #0E1C29; --accent-soft: #26405A; --link: #A3C6E4; --ring: #A3C6E4;
+  --envelope: #54462F; --envelope-edge: #B89A67; --stamp: #D9C2F5;
+  color-scheme: dark;
+}

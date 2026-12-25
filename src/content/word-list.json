@@ -1,0 +1,22 @@
+[
+  {"use": "harsh words, what was said, a remark", "not": "slander, defamation, abuse", "why": "\"Slander\" is a word from the law, and it tells others what the app is about", "stop": ["slander", "defamation", "abuse"]},
+  {"use": "what people say", "not": "the talk, gossip, rumours", "why": "Clear at first reading. \"Gossip\" sounds harmless", "stop": ["the talk", "gossip", "rumours"]},
+  {"use": "an old memory", "not": "scene, event, trauma, wound", "why": "One thing has one name. \"Trauma\" decides something that the app cannot know", "stop": ["scene", "trauma", "wound"]},
+  {"use": "the harsh voice in me", "not": "inner critic, superego, old voice", "why": "The names of the approaches stand only in the short texts", "stop": ["inner critic", "superego", "old voice"]},
+  {"use": "your part, their part", "not": "guilt, fault, blame", "why": "\"Fault\" already contains a verdict. It only stands where I notice it in myself: \"If all of it seems to be your fault\"", "stop": ["guilt"]},
+  {"use": "the others, they, the one who said it", "not": "bullies, enemies, psychopaths, narcissists", "why": "No label for anybody, ever", "stop": ["bullies", "enemies", "psychopaths", "narcissists"]},
+  {"use": "your younger self, your older self", "not": "your inner child, your adult self", "why": "People understand them at once", "stop": ["your inner child", "your adult self"]},
+  {"use": "goes deep", "not": "intense, heavy, difficult", "why": "It says what the exercise does, not how bad it is", "stop": ["intense"]},
+  {"use": "something quiet", "not": "crisis, emergency, first aid", "why": "A bad day is a bad day, not an emergency", "stop": ["crisis", "emergency", "first aid"]},
+  {"use": "Perhaps not today", "not": "not allowed, locked, blocked", "why": "The app advises, and I decide", "stop": ["not allowed", "locked", "blocked"]},
+  {"use": "covered", "not": "hidden, locked, private", "why": "\"Hidden\" sounds as if I had something to hide", "stop": ["hidden", "locked", "private"]},
+  {"use": "it rests, resting", "not": "blocked, paused", "why": "The memory rests, and so do I", "stop": ["blocked", "paused"]},
+  {"use": "put aside", "not": "archived, postponed", "why": "What I would do with a letter", "stop": ["archived", "postponed"]},
+  {"use": "short answer", "not": "comeback, assertive defence", "why": "I do not want to win", "stop": ["comeback", "assertive defence"]},
+  {"use": "a sting", "not": "trigger, attack, shock", "why": "A small word for something that passes", "stop": ["trigger", "shock"]},
+  {"use": "the number", "not": "score, level, value", "why": "It is not an exam", "stop": ["score", "level", "value"]},
+  {"use": "signs", "not": "goals, results, progress", "why": "Signs are noticed, not reached", "stop": ["goals", "results"]},
+  {"use": "practise", "not": "train, exercise (as a verb)", "why": "\"Exercise\" is already the name of something else here", "stop": ["train"]},
+  {"use": "take out, bring back", "not": "delete, deactivate, restore", "why": "For exercises. \"Throw away\" is for memories, and for a joke that makes me smaller", "stop": ["deactivate", "restore"]},
+  {"use": "remember, notice", "not": "track, monitor, log", "why": "I live, I do not measure", "stop": ["track", "monitor", "log"]}
+]

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- A plain closed envelope, seen from the front. After a change, run: npm run icons -->
+  <rect width="512" height="512" rx="104" fill="#1F4467"/>
+  <rect x="112" y="168" width="288" height="190" rx="12" fill="#D9C39C"/>
+  <path d="M120 178 L256 280 L392 178" fill="none" stroke="#8A6F41" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

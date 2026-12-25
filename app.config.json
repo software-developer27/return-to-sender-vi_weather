@@ -1,0 +1,11 @@
+{
+  "name": "Return to Sender",
+  "shortName": "Return to Sender",
+  "slug": "return-to-sender",
+  "description": "My own exercises and notes. Everything stays on this device.",
+  "address": "https://return-to-sender.paulatims.workers.dev",
+  "themeColor": "#1F4467",
+  "backgroundColor": "#EAF0F4",
+  "atLeast": { "exercises": 33, "kinds": 11, "paths": 5 },
+  "starter": "4.1"
+}
